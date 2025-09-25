@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>📚 Library Book Management System</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input, button { margin: 5px; }
+    .book { border: 1px solid #ccc; padding: 10px; margin: 5px 0; background: #f9f9f9; }
+  </style>
+</head>
+<body>
+
+  <h1>📚 Library Book Management System</h1>
+
+  <h3>Add Book</h3>
+  <input type="text" id="bookTitle" placeholder="Book Title">
+  <input type="text" id="bookAuthor" placeholder="Author">
+  <button onclick="handleAddBook()">Add Book</button>
+
+  <h3>Issue / Return</h3>
+  <input type="text" id="issueTitle" placeholder="Title to Issue">
+  <button onclick="handleIssueBook()">Issue</button>
+  <input type="text" id="returnTitle" placeholder="Title to Return">
+  <button onclick="handleReturnBook()">Return</button>
+
+  <h3>Search / Remove Damaged</h3>
+  <input type="text" id="searchTitle" placeholder="Search Book">
+  <button onclick="handleSearchBook()">Search</button>
+  <input type="text" id="removeTitle" placeholder="Remove Damaged Book">
+  <button onclick="handleRemoveBook()">Remove</button>
+
+  <h3>List & Summary</h3>
+  <button onclick="listBooks()">📋 List All Books</button>
+  <button onclick="handleAvailableBooks()">✅ Show Available</button>
+  <button onclick="handleIssuedSummary()">📊 Issued Summary</button>
+  <button onclick="handleCheckAllReturned()">🔄 Check All Returned</button>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
